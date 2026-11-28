@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cổng Hỗ Trợ Chữ Ký Số VNPT-CA, Hóa Đơn Điện Tử, BHXH &amp; Thuế</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#072a49',
+                            primary: '#0b4f8a',
+                            secondary: '#1d4ed8',
+                            accent: '#f59e0b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+    <!-- TOP BAR -->
+    <div class="bg-brand-dark text-slate-200 text-xs py-2 border-b border-blue-900/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <span class="flex items-center gap-1.5"><i class="fa-solid fa-headset text-amber-400"></i> Hỗ Trợ Kỹ Thuật VNPT-CA • Hóa Đơn Điện Tử • BHXH 24/7</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="https://zalo.me/0916731612" target="_blank" rel="noopener noreferrer" class="bg-sky-600 hover:bg-sky-500 text-white font-semibold px-3 py-1 rounded-full flex items-center gap-1.5 transition">
+                    <span>Zalo: 0916.731.612</span>
+                </a>
+                <a href="tel:0916731612" class="bg-amber-500 hover:bg-amber-600 text-white font-bold px-3 py-1 rounded-full flex items-center gap-1.5 transition">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>0916.731.612</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-40 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex justify-between items-center gap-4">
+            <a href="#" onclick="switchSupportTab('docs'); return false;" class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand-primary to-sky-600 text-white flex items-center justify-center shadow-md">
+                    <i class="fa-solid fa-shield-halved text-xl"></i>
+                </div>
+                <div>
+                    <span class="font-heading font-extrabold text-base sm:text-lg text-brand-primary block leading-none">HỖ TRỢ VNPT-CA &amp; THUẾ</span>
+                    <span class="text-[11px] font-medium text-slate-500 block mt-1">Chữ Ký Số • VNPT Invoice • VNPT BHXH • Tiện Ích Kế Toán</span>
+                </div>
+            </a>
+
+            <div class="flex items-center gap-2.5">
+                <a href="#bang-gia-vnpt" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold text-brand-primary bg-blue-50 hover:bg-blue-100 border border-blue-200 transition">
+                    <i class="fa-solid fa-tags"></i> Bảng Giá VNPT 2026
+                </a>
+                <a href="https://smartca.vnpt.vn/download/VNPT-CA%20Plugin_Office_Setup.exe" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-amber-500 hover:bg-amber-600 text-white shadow-sm transition">
+                    <i class="fa-solid fa-download"></i>
+                    <span>Tải VNPT-CA Plugin</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative bg-gradient-to-br from-brand-dark via-brand-primary to-sky-800 text-white py-10 sm:py-14 overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-flex items-center gap-2 text-xs font-semibold bg-white/10 border border-white/20 px-3.5 py-1.5 rounded-full mb-4">
+                <i class="fa-solid fa-circle-check text-amber-400"></i> Cổng Hỗ Trợ Khách Hàng Doanh Nghiệp &amp; Hộ Kinh Doanh
+            </span>
+            <h1 class="font-heading text-2xl sm:text-4xl font-extrabold tracking-tight mb-3">
+                Trung Tâm Hỗ Trợ Chữ Ký Số VNPT-CA &amp; Tiện Ích Thuế
+            </h1>
+            <p class="text-blue-100 text-xs sm:text-sm max-w-2xl mx-auto mb-7">
+                Tài liệu xử lý lỗi ký số, kho phần mềm VNPT-CA &amp; Hải quan, tiện ích kế toán, tra cứu cán bộ quản lý thuế và bảng giá dịch vụ VNPT chính thức.
+            </p>
+
+            <!-- THANH CHUYỂN ĐỔI 5 PHÂN HỆ CHÍNH -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 max-w-5xl mx-auto">
+                <button type="button" onclick="switchSupportTab('docs')" id="main-tab-btn-docs" class="main-tab-btn p-3 rounded-2xl text-xs sm:text-sm font-bold bg-amber-500 text-white shadow-lg flex items-center justify-center gap-2 transition">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>Tài liệu hỗ trợ</span>
+                </button>
+                <button type="button" onclick="switchSupportTab('software')" id="main-tab-btn-software" class="main-tab-btn p-3 rounded-2xl text-xs sm:text-sm font-semibold bg-white/15 hover:bg-white/25 text-white border border-white/20 flex items-center justify-center gap-2 transition">
+                    <i class="fa-solid fa-cloud-arrow-down"></i>
+                    <span>Phần mềm hỗ trợ</span>
+                </button>
+                <button type="button" onclick="switchSupportTab('tools')" id="main-tab-btn-tools" class="main-tab-btn p-3 rounded-2xl text-xs sm:text-sm font-semibold bg-white/15 hover:bg-white/25 text-white border border-white/20 flex items-center justify-center gap-2 transition">
+                    <i class="fa-solid fa-calculator"></i>
+                    <span>Tiện ích kế toán</span>
+                </button>
+                <button type="button" onclick="switchSupportTab('tax-officer')" id="main-tab-btn-tax-officer" class="main-tab-btn p-3 rounded-2xl text-xs sm:text-sm font-semibold bg-white/15 hover:bg-white/25 text-white border border-white/20 flex items-center justify-center gap-2 transition">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <span>Tra cứu QL thuế DN</span>
+                </button>
+                <button type="button" onclick="switchSupportTab('exit-ban')" id="main-tab-btn-exit-ban" class="main-tab-btn col-span-2 sm:col-span-1 p-3 rounded-2xl text-xs sm:text-sm font-semibold bg-white/15 hover:bg-white/25 text-white border border-white/20 flex items-center justify-center gap-2 transition">
+                    <i class="fa-solid fa-passport"></i>
+                    <span>Tra cứu xuất nhập cảnh</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT 2 CỘT -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow w-full space-y-10">
+        <div class="flex flex-col lg:flex-row gap-8 items-start">
+
+            <!-- CỘT TRÁI (65%): NỘI DUNG TƯƠNG TÁC -->
+            <div class="w-full lg:w-[64%] xl:w-[66%] space-y-6">
+
+                <!-- TAB 1: TÀI LIỆU HỖ TRỢ -->
+                <div id="tab-panel-docs" class="support-tab-panel space-y-5">
+                    <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200 flex flex-col sm:flex-row gap-3 justify-between items-center">
+                        <div class="relative w-full">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-slate-400 text-sm"></i>
+                            <input type="text" id="doc-search-input" oninput="renderDocsList()" placeholder="Tìm kiếm lỗi ký số, Java Hải quan, XSD, iTaxViewer, eTax, SmartCA..." class="w-full pl-10 pr-4 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-brand-primary focus:bg-white">
+                        </div>
+                        <select id="doc-topic-select" onchange="renderDocsList()" class="w-full sm:w-52 px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl font-medium text-slate-700 focus:outline-none focus:border-brand-primary">
+                            <option value="all">Tất cả chủ đề</option>
+                            <option value="Lỗi ký số">Lỗi ký số</option>
+                            <option value="Nộp tờ khai thuế">Nộp tờ khai thuế</option>
+                            <option value="Phần mềm hỗ trợ">Phần mềm hỗ trợ</option>
+                            <option value="VNPT-CA & SmartCA">VNPT-CA &amp; SmartCA</option>
+                        </select>
+                    </div>
+
+                    <div id="docs-list-container" class="space-y-4"></div>
+                </div>
+
+                <!-- TAB 2: PHẦN MỀM HỖ TRỢ -->
+                <div id="tab-panel-software" class="support-tab-panel hidden space-y-5">
+                    <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200">
+                        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-100">
+                            <div class="flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-xl bg-blue-50 text-brand-primary flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-cloud-arrow-down"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-heading font-bold text-lg text-slate-900">Kho Phần Mềm Hỗ Trợ Chữ Ký Số, Hải Quan &amp; Thuế</h3>
+                                    <p class="text-xs text-slate-500">Tổng hợp bộ cài chính thức từ VNPT-CA, Tổng cục Hải quan và Tổng cục Thuế</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full">
+                                An toàn • Đã kiểm duyệt
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <!-- Phần mềm 1: VNPT-CA Plugin -->
+                            <div class="p-4 rounded-2xl bg-blue-50/50 border border-blue-200 flex flex-col justify-between gap-3">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-brand-primary text-white flex items-center justify-center font-bold text-xs shrink-0">VNPT</div>
+                                    <div>
+                                        <h4 class="font-heading font-bold text-sm text-slate-900">VNPT-CA Plugin Ký Số</h4>
+                                        <p class="text-xs text-slate-600 mt-1">Công cụ ký số điện tử trên trình duyệt Chrome/Edge, Dịch vụ công, Thuế điện tử &amp; Office.</p>
+                                    </div>
+                                </div>
+                                <a href="https://smartca.vnpt.vn/download/VNPT-CA%20Plugin_Office_Setup.exe" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-brand-primary hover:bg-brand-secondary text-white text-xs font-bold flex items-center justify-center gap-2 transition">
+                                    <i class="fa-solid fa-download"></i>
+                                    <span>Tải về VNPT-CA Plugin</span>
+                                </a>
+                            </div>
+
+                            <!-- Phần mềm 2: Java cho Hải quan -->
+                            <div class="p-4 rounded-2xl bg-orange-50/70 border border-orange-200 flex flex-col justify-between gap-3">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-orange-600 text-white flex items-center justify-center font-bold text-xs shrink-0">JAVA</div>
+                                    <div>
+                                        <div class="flex items-center gap-1.5 flex-wrap">
+                                            <h4 class="font-heading font-bold text-sm text-slate-900">Java Cho Hải Quan (VNACCS)</h4>
+                                            <span class="text-[10px] font-bold bg-orange-100 text-orange-800 px-1.5 py-0.5 rounded">JRE 7u79</span>
+                                        </div>
+                                        <p class="text-xs text-slate-600 mt-1">Bộ cài Java chuyên dụng ký số khai báo Hải quan điện tử (VNACCS/VCIS, E-Customs) tương thích USB Token.</p>
+                                    </div>
+                                </div>
+                                <div class="space-y-1.5">
+                                    <a href="https://download.customs.gov.vn/Upload/Java/jre-7u79-windows-i586.exe" download="Java-Hai-Quan.exe" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition">
+                                        <i class="fa-solid fa-download"></i>
+                                        <span>Tải Java Cho Hải Quan (.exe)</span>
+                                    </a>
+                                    <p class="text-[10px] text-slate-500 text-center">Bản 32-bit chuẩn tương thích trình duyệt ký số Hải quan</p>
+                                </div>
+                            </div>
+
+                            <!-- Phần mềm 3: VNPT-CA Token Manager -->
+                            <div class="p-4 rounded-2xl bg-sky-50/50 border border-sky-200 flex flex-col justify-between gap-3">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-sky-600 text-white flex items-center justify-center font-bold text-xs shrink-0">TOKEN</div>
+                                    <div>
+                                        <h4 class="font-heading font-bold text-sm text-slate-900">VNPT-CA Token Manager</h4>
+                                        <p class="text-xs text-slate-600 mt-1">Trình quản lý thiết bị USB Token VNPT-CA, đổi mã PIN, xem hạn chứng thư số &amp; cài Root CA.</p>
+                                    </div>
+                                </div>
+                                <button type="button" onclick="showToast('VNPT-CA Token Manager', 'Cắm USB Token vào máy tính và chạy tệp Setup trực tiếp từ ổ đĩa CD ảo VNPT-CA để cài đặt nhanh nhất.')" class="w-full py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition">
+                                    <i class="fa-solid fa-circle-info"></i>
+                                    <span>Hướng dẫn cài Driver Token</span>
+                                </button>
+                            </div>
+
+                            <!-- Phần mềm 4: HTKK -->
+                            <div class="p-4 rounded-2xl bg-red-50/50 border border-red-200 flex flex-col justify-between gap-3">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-red-600 text-white flex items-center justify-center font-bold text-xs shrink-0">HTKK</div>
+                                    <div>
+                                        <h4 class="font-heading font-bold text-sm text-slate-900">Phần Mềm HTKK Mới Nhất 2026</h4>
+                                        <p class="text-xs text-slate-600 mt-1">Phần mềm Hỗ trợ kê khai thuế của Tổng cục Thuế, chuẩn định dạng XSD mới nhất.</p>
+                                    </div>
+                                </div>
+                                <a href="https://thuedientu.gdt.gov.vn/" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition">
+                                    <i class="fa-solid fa-download"></i>
+                                    <span>Tải HTKK từ Tổng cục Thuế</span>
+                                </a>
+                            </div>
+
+                            <!-- Phần mềm 5: iTaxViewer -->
+                            <div class="p-4 rounded-2xl bg-amber-50/50 border border-amber-200 flex flex-col justify-between gap-3">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center font-bold text-xs shrink-0">XML</div>
+                                    <div>
+                                        <h4 class="font-heading font-bold text-sm text-slate-900">iTaxViewer 2026</h4>
+                                        <p class="text-xs text-slate-600 mt-1">Ứng dụng đọc và in tờ khai thuế, thông báo thuế định dạng XML của Tổng cục Thuế.</p>
+                                    </div>
+                                </div>
+                                <a href="https://thuedientu.gdt.gov.vn/" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold flex items-center justify-center gap-2 transition">
+                                    <i class="fa-solid fa-download"></i>
+                                    <span>Tải iTaxViewer 2026</span>
+                                </a>
+                            </div>
+
+                            <!-- Phần mềm 6: CTSigningHub -->
+                            <div class="p-4 rounded-2xl bg-indigo-50/50 border border-indigo-200 flex flex-col justify-between gap-3">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-xs shrink-0">SIGN</div>
+                                    <div>
+                                        <h4 class="font-heading font-bold text-sm text-slate-900">CTSigningHub (Ký Offline DVC)</h4>
+                                        <p class="text-xs text-slate-600 mt-1">Tool ký số offline bằng USB Token trước khi nộp hồ sơ lên Dịch vụ công Thuế (giải nén .rar &rarr; chạy <code>CTSigningHub.exe</code>).</p>
+                                    </div>
+                                </div>
+                                <a href="https://dichvucong.gdt.gov.vn/" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition">
+                                    <i class="fa-solid fa-download"></i>
+                                    <span>Tải từ Dịch vụ công Thuế</span>
+                                </a>
+                            </div>
+
+                            <!-- Phần mềm 7: vSign Offline -->
+                            <div class="p-4 rounded-2xl bg-teal-50/60 border border-teal-200 flex flex-col justify-between gap-3">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center font-bold text-xs shrink-0">VSIGN</div>
+                                    <div>
+                                        <div class="flex items-center gap-1.5 flex-wrap">
+                                            <h4 class="font-heading font-bold text-sm text-slate-900">Phần Mềm Ký Offline vSign</h4>
+                                            <span class="text-[10px] font-bold bg-teal-100 text-teal-800 px-1.5 py-0.5 rounded">vSignPdf.exe</span>
+                                        </div>
+                                        <p class="text-xs text-slate-600 mt-1">Công cụ ký số offline tệp PDF &amp; Office bằng USB Token VNPT-CA/VGCA (giải nén toàn bộ thư mục trước khi chạy <code>vSignPdf.exe</code>).</p>
+                                    </div>
+                                </div>
+                                <div class="space-y-1.5">
+                                    <a href="./vSign-Offline.zip" download="vSign-Offline.zip" onclick="showToast('Đang tải vSign Offline', 'Giải nén toàn bộ thư mục vSign-Offline.zip trước khi chạy vSignPdf.exe để giữ đủ các tệp thư viện .dll đi kèm.')" class="w-full py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition">
+                                        <i class="fa-solid fa-file-zipper"></i>
+                                        <span>Tải Bộ Ký Offline vSign (.zip)</span>
+                                    </a>
+                                    <p class="text-[10px] text-slate-500 text-center">Giải nén cả thư mục &rarr; chạy <code>vSignPdf.exe</code></p>
+                                </div>
+                            </div>
+
+                            <!-- Phần mềm 8: UltraViewer -->
+                            <div class="p-4 rounded-2xl bg-emerald-50/50 border border-emerald-200 flex flex-col justify-between gap-3">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold text-xs shrink-0">UV</div>
+                                    <div>
+                                        <h4 class="font-heading font-bold text-sm text-slate-900">UltraViewer Hỗ Trợ Từ Xa</h4>
+                                        <p class="text-xs text-slate-600 mt-1">Cài đặt UltraViewer và gửi ID &amp; Mật khẩu qua Zalo <strong class="text-emerald-700">0916.731.612</strong> để kỹ thuật viên hỗ trợ cài đặt trực tiếp.</p>
+                                    </div>
+                                </div>
+                                <a href="https://www.ultraviewer.net/vi/download.html" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition">
+                                    <i class="fa-solid fa-download"></i>
+                                    <span>Tải UltraViewer</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 3: TIỆN ÍCH KẾ TOÁN CHẠY TRỰC TIẾP -->
+                <div id="tab-panel-tools" class="support-tab-panel hidden space-y-6">
+                    <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200">
+                        <h3 class="font-heading font-bold text-lg text-slate-900 mb-1 flex items-center gap-2">
+                            <i class="fa-solid fa-coins text-amber-500"></i>
+                            <span>Tính Thuế GTGT (VAT 8% / 10%) &amp; Đọc Số Tiền Bằng Chữ</span>
+                        </h3>
+                        <p class="text-xs text-slate-500 mb-4">Tiện ích hỗ trợ kế toán xuất hóa đơn VNPT Invoice nhanh chóng, chính xác.</p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">Số tiền trước thuế (VNĐ)</label>
+                                <input type="number" id="vat-base-amount" oninput="calculateVatHelper()" value="10000000" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm font-bold text-slate-800 focus:outline-none focus:border-brand-primary">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">Thuế suất GTGT</label>
+                                <select id="vat-rate-select" onchange="calculateVatHelper()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm font-semibold text-slate-800 bg-white focus:outline-none focus:border-brand-primary">
+                                    <option value="0.08" selected>8% (Nghị quyết giảm thuế)</option>
+                                    <option value="0.10">10% (Tiêu chuẩn)</option>
+                                    <option value="0.05">5%</option>
+                                    <option value="0">0% / Không chịu thuế</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">Tổng thanh toán sau thuế</label>
+                                <div id="vat-total-display" class="w-full px-3.5 py-2.5 rounded-xl bg-blue-50 border border-blue-200 text-sm font-extrabold text-brand-primary">
+                                    10.800.000đ
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200/80 text-xs sm:text-sm">
+                            <span class="font-bold text-amber-900">Bằng chữ: </span>
+                            <span id="vat-words-display" class="italic text-slate-800 font-medium">Mười triệu tám trăm nghìn đồng chẵn./.</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200">
+                        <h3 class="font-heading font-bold text-lg text-slate-900 mb-1 flex items-center gap-2">
+                            <i class="fa-solid fa-file-code text-brand-primary"></i>
+                            <span>Trình Đọc Nhanh Tệp Hóa Đơn / Tờ Khai XML</span>
+                        </h3>
+                        <p class="text-xs text-slate-500 mb-4">Chọn tệp <code>.xml</code> từ máy tính để xem nhanh thông tin mã số thuế, tên đơn vị và tổng tiền ngay trên trình duyệt.</p>
+                        <input type="file" accept=".xml" onchange="parseXmlFileInline(event)" class="block w-full text-xs text-slate-600 file:mr-4 file:py-2.5 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-brand-primary file:text-white hover:file:bg-brand-secondary cursor-pointer">
+                        <div id="xml-preview-output" class="hidden mt-4 p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs space-y-1.5"></div>
+                    </div>
+                </div>
+
+                <!-- TAB 4: TRA CỨU CÁN BỘ QL THUẾ DN -->
+                <div id="tab-panel-tax-officer" class="support-tab-panel hidden space-y-5">
+                    <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200">
+                        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-4 border-b border-slate-100">
+                            <div class="flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-xl bg-blue-50 text-brand-primary flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-user-tie"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-heading font-bold text-lg text-slate-900">Tra cứu cán bộ QL thuế DN</h3>
+                                    <p class="text-xs text-slate-500">Tra cứu cơ quan thuế quản lý trực tiếp &amp; mở ThongTinCongTy.vn ngay tại đây</p>
+                                </div>
+                            </div>
+                            <button type="button" onclick="toggleEmbeddedTaxSite()" class="px-3.5 py-2 rounded-xl bg-brand-primary hover:bg-brand-secondary text-white text-xs font-bold flex items-center gap-1.5 transition">
+                                <i class="fa-solid fa-up-right-from-square"></i>
+                                <span>Mở ThongTinCongTy.vn ngay trên trang</span>
+                            </button>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-2.5 mb-4">
+                            <input type="text" id="mst-officer-input" placeholder="Nhập MST 10 số hoặc 13 số (VD: 0109936686)..." class="flex-grow px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-brand-primary">
+                            <button type="button" onclick="searchTaxOfficerInfo()" class="px-6 py-3 rounded-xl bg-brand-primary hover:bg-brand-secondary text-white font-bold text-sm flex items-center justify-center gap-2 shrink-0 transition">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                <span>Tra cứu ngay</span>
+                            </button>
+                        </div>
+
+                        <div id="tax-officer-result" class="p-4 rounded-xl bg-blue-50/70 border border-blue-200/80 text-xs sm:text-sm text-slate-700">
+                            <p class="font-bold text-slate-900 mb-1">Hướng dẫn tra cứu cán bộ quản lý thuế doanh nghiệp:</p>
+                            <p>• Nhập <strong>Mã số thuế doanh nghiệp</strong> và bấm <strong>Tra cứu ngay</strong> để hệ thống lấy thông tin doanh nghiệp và mở khung tra cứu trực tiếp ngay bên dưới.</p>
+                        </div>
+
+                        <div id="embedded-ttct-wrapper" class="mt-4 rounded-2xl overflow-hidden border border-slate-300 bg-white">
+                            <div class="bg-slate-100 px-4 py-2 flex items-center justify-between text-xs border-b border-slate-200">
+                                <span class="font-semibold text-slate-700"><i class="fa-solid fa-globe text-brand-primary mr-1.5"></i>Khung tra cứu trực tiếp: <span id="ttct-current-url">https://thongtincongty.vn/</span></span>
+                                <a id="ttct-external-link" href="https://thongtincongty.vn/" target="_blank" rel="noopener noreferrer" class="text-brand-primary font-bold hover:underline">Mở tab mới ↗</a>
+                            </div>
+                            <iframe id="ttct-iframe" src="https://thongtincongty.vn/" class="w-full h-[520px] border-0" loading="lazy" title="Tra cứu ThongTinCongTy.vn"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 5: TRA CỨU TRẠNG THÁI XUẤT NHẬP CẢNH -->
+                <div id="tab-panel-exit-ban" class="support-tab-panel hidden space-y-5">
+                    <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200">
+                        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-4 border-b border-slate-100">
+                            <div>
+                                <h3 class="font-heading font-bold text-lg text-slate-900">Tra cứu thông báo tạm hoãn xuất cảnh</h3>
+                                <p class="text-xs text-slate-500">Kết nối trực tiếp cổng tra cứu công khai của Tổng cục Thuế ngay trên trang</p>
+                            </div>
+                            <a href="https://gdt.gov.vn/wps/portal/Home/nt/xc" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-blue-50 text-brand-primary text-xs font-bold">
+                                Mở cổng GDT ↗
+                            </a>
+                        </div>
+                        <div class="rounded-2xl overflow-hidden border border-slate-300">
+                            <iframe src="https://gdt.gov.vn/wps/portal/Home/nt/xc" class="w-full h-[520px] border-0" loading="lazy" title="Tra cứu tạm hoãn xuất cảnh Tổng cục Thuế"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CỘT PHẢI (35%): FORM ĐĂNG KÝ NHANH & CHỌN GÓI NHANH -->
+            <aside class="w-full lg:w-[36%] xl:w-[34%] space-y-6">
+                <div class="bg-gradient-to-b from-brand-primary to-brand-dark rounded-2xl p-6 text-white shadow-lg border border-blue-800">
+                    <span class="inline-block bg-amber-500 text-white text-[11px] font-bold uppercase px-2.5 py-0.5 rounded-full mb-2">Hỗ trợ VNPT 24/7</span>
+                    <h3 class="font-heading font-extrabold text-xl mb-1.5">Đăng Ký / Gia Hạn Dịch Vụ VNPT</h3>
+                    <p class="text-xs text-blue-100 mb-4 leading-relaxed">
+                        Tư vấn cấp mới, gia hạn VNPT-CA, SmartCA, Hóa đơn điện tử VNPT Invoice &amp; VNPT BHXH nhanh chóng.
+                    </p>
+
+                    <form onsubmit="submitQuickRegister(event)" class="space-y-3">
+                        <div>
+                            <label class="block text-xs font-medium text-blue-100 mb-1">Gói dịch vụ quan tâm *</label>
+                            <input type="text" id="reg-selected-package" required value="Gia hạn VNPT CA Tổ chức DN - 1 Năm (1.249.855đ)" class="w-full px-3.5 py-2.5 rounded-xl bg-white text-slate-800 text-xs sm:text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-amber-400">
+                        </div>
+                        <div>
+                            <input type="text" id="reg-name" required placeholder="Họ tên người liên hệ *" class="w-full px-3.5 py-2.5 rounded-xl bg-white text-slate-800 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-400">
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-2.5">
+                            <input type="tel" id="reg-phone" required placeholder="Số điện thoại / Zalo *" class="w-full px-3.5 py-2.5 rounded-xl bg-white text-slate-800 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-400">
+                            <input type="text" id="reg-mst" placeholder="Mã số thuế (Nếu có)" class="w-full px-3.5 py-2.5 rounded-xl bg-white text-slate-800 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-400">
+                        </div>
+                        <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-white font-heading font-bold text-sm py-3 rounded-xl shadow-md transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>GỬI YÊU CẦU TƯ VẤN</span>
+                        </button>
+                    </form>
+
+                    <div class="mt-4 pt-4 border-t border-white/15 flex items-center justify-between text-xs">
+                        <span class="text-blue-200">Hotline / Zalo trực tiếp:</span>
+                        <a href="tel:0916731612" class="font-extrabold text-amber-300 text-sm hover:underline">0916.731.612</a>
+                    </div>
+                </div>
+
+                <!-- Widget Chọn Nhanh Gói Cước VNPT -->
+                <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 space-y-4">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                        <h3 class="font-heading font-bold text-slate-900 text-base flex items-center gap-2">
+                            <i class="fa-solid fa-sliders text-brand-primary"></i>
+                            <span>Chọn Nhanh Gói VNPT</span>
+                        </h3>
+                        <select onchange="applyMasterTermDropdown(this.value)" class="text-xs font-semibold bg-slate-100 text-slate-700 px-2.5 py-1.5 rounded-lg border border-slate-200">
+                            <option value="all">Tất cả kỳ hạn</option>
+                            <option value="1y">Kỳ hạn 1 Năm</option>
+                            <option value="2y">Kỳ hạn 2 Năm</option>
+                            <option value="3y">Kỳ hạn 3 Năm</option>
+                        </select>
+                    </div>
+
+                    <!-- 1. VNPT-CA & SmartCA -->
+                    <div class="p-3.5 rounded-xl bg-blue-50/60 border border-blue-200/80 space-y-2">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-brand-primary">1. VNPT-CA &amp; SmartCA</span>
+                            <span id="badge-vnpt-ca" class="text-[10px] font-bold bg-blue-100 text-brand-primary px-2 py-0.5 rounded-full"></span>
+                        </div>
+                        <select id="select-vnpt-ca" onchange="updateSinglePackageDropdown('vnptCa')" class="w-full p-2 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-800"></select>
+                        <div class="flex items-center justify-between pt-1">
+                            <div>
+                                <span id="price-vnpt-ca" class="text-sm font-extrabold text-brand-primary block"></span>
+                                <span id="note-vnpt-ca" class="text-[10px] text-slate-500"></span>
+                            </div>
+                            <button type="button" onclick="chooseDropdownPackage('vnptCa')" class="px-3 py-1.5 rounded-lg bg-brand-primary hover:bg-brand-secondary text-white text-xs font-bold">Chọn gói</button>
+                        </div>
+                    </div>
+
+                    <!-- 2. VNPT INVOICE -->
+                    <div class="p-3.5 rounded-xl bg-amber-50/60 border border-amber-200/80 space-y-2">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-amber-800">2. VNPT INVOICE (VAT 8%)</span>
+                            <span id="badge-vnpt-invoice" class="text-[10px] font-bold bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full"></span>
+                        </div>
+                        <select id="select-vnpt-invoice" onchange="updateSinglePackageDropdown('vnptInvoice')" class="w-full p-2 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-800"></select>
+                        <div class="flex items-center justify-between pt-1">
+                            <div>
+                                <span id="price-vnpt-invoice" class="text-sm font-extrabold text-amber-700 block"></span>
+                                <span id="note-vnpt-invoice" class="text-[10px] text-slate-500"></span>
+                            </div>
+                            <button type="button" onclick="chooseDropdownPackage('vnptInvoice')" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold">Chọn gói</button>
+                        </div>
+                    </div>
+
+                    <!-- 3. VNPT BHXH -->
+                    <div class="p-3.5 rounded-xl bg-emerald-50/60 border border-emerald-200/80 space-y-2">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-emerald-800">3. VNPT BHXH (VAN)</span>
+                            <span id="badge-vnpt-bhxh" class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full"></span>
+                        </div>
+                        <select id="select-vnpt-bhxh" onchange="updateSinglePackageDropdown('vnptBhxh')" class="w-full p-2 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-800"></select>
+                        <div class="flex items-center justify-between pt-1">
+                            <div>
+                                <span id="price-vnpt-bhxh" class="text-sm font-extrabold text-emerald-700 block"></span>
+                                <span id="note-vnpt-bhxh" class="text-[10px] text-slate-500"></span>
+                            </div>
+                            <button type="button" onclick="chooseDropdownPackage('vnptBhxh')" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">Chọn gói</button>
+                        </div>
+                    </div>
+
+                    <!-- 4. VNPT INVOICE MTT -->
+                    <div class="p-3.5 rounded-xl bg-purple-50/60 border border-purple-200/80 space-y-2">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold text-purple-800">4. VNPT INVOICE MTT</span>
+                            <span id="badge-vnpt-mtt" class="text-[10px] font-bold bg-purple-100 text-purple-800 px-2 py-0.5 rounded-full"></span>
+                        </div>
+                        <select id="select-vnpt-mtt" onchange="updateSinglePackageDropdown('vnptMtt')" class="w-full p-2 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-800"></select>
+                        <div class="flex items-center justify-between pt-1">
+                            <div>
+                                <span id="price-vnpt-mtt" class="text-sm font-extrabold text-purple-700 block"></span>
+                                <span id="note-vnpt-mtt" class="text-[10px] text-slate-500"></span>
+                            </div>
+                            <button type="button" onclick="chooseDropdownPackage('vnptMtt')" class="px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-700 text-white text-xs font-bold">Chọn gói</button>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <!-- BẢNG GIÁ CHI TIẾT DỊCH VỤ VNPT -->
+        <section id="bang-gia-vnpt" class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 mb-5 border-b border-slate-100">
+                <div>
+                    <h2 class="font-heading font-extrabold text-xl text-slate-900">Bảng Giá Dịch Vụ VNPT Chính Thức</h2>
+                    <p class="text-xs text-slate-500 mt-0.5">Bấm trực tiếp vào mức giá hoặc nút "Chọn gói" để điền nhanh vào biểu mẫu đăng ký</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button type="button" id="vnpt-tab-ca" onclick="switchVnptPricingTab('ca')" class="vnpt-price-tab px-3.5 py-2 rounded-xl text-xs font-bold bg-brand-primary text-white shadow-sm transition">VNPT-CA &amp; SmartCA</button>
+                    <button type="button" id="vnpt-tab-bhxh" onclick="switchVnptPricingTab('bhxh')" class="vnpt-price-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-blue-50 transition">VNPT BHXH</button>
+                    <button type="button" id="vnpt-tab-invoice" onclick="switchVnptPricingTab('invoice')" class="vnpt-price-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-blue-50 transition">VNPT INVOICE</button>
+                    <button type="button" id="vnpt-tab-mtt" onclick="switchVnptPricingTab('mtt')" class="vnpt-price-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-blue-50 transition">VNPT INVOICE MTT</button>
+                </div>
+            </div>
+            <div id="vnpt-pricing-table-container" class="overflow-x-auto"></div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-8 mt-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+            <p>© 2026 Cổng Hỗ Trợ Chữ Ký Số VNPT-CA, Hóa Đơn Điện Tử &amp; BHXH.</p>
+            <div class="flex items-center gap-4">
+                <a href="https://zalo.me/0916731612" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline font-semibold">Zalo Kỹ Thuật: 0916.731.612</a>
+                <span>•</span>
+                <a href="tel:0916731612" class="text-amber-400 hover:underline font-semibold">Hotline: 0916.731.612</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING ZALO & CALL BUTTON -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-2.5">
+        <a href="https://zalo.me/0916731612" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 bg-sky-500 hover:bg-sky-600 text-white px-4 py-3 rounded-full shadow-lg text-xs font-bold transition">
+            <span class="bg-white text-sky-600 px-1.5 py-0.5 rounded font-extrabold">Zalo</span>
+            <span>0916.731.612</span>
+        </a>
+        <a href="tel:0916731612" class="flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-white px-4 py-3 rounded-full shadow-lg text-xs font-bold transition">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span>0916.731.612</span>
+        </a>
+    </div>
+
+    <!-- TOAST -->
+    <div id="toast-box" class="fixed bottom-5 left-5 z-50 hidden max-w-sm bg-slate-900 text-white p-4 rounded-2xl shadow-2xl border border-slate-700 text-xs">
+        <p id="toast-title" class="font-bold text-sm text-amber-400 mb-0.5"></p>
+        <p id="toast-desc" class="text-slate-200"></p>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. DỮ LIỆU BẢNG GIÁ CHÍNH XÁC CỦA BẠN
+        // ==========================================
+        const DEFAULT_PRICING_CATALOG = {
+            vnptCa: [
+                { term: '1y', name: 'Gia hạn VNPT CA Tổ chức DN - 1 Năm', price: '1.249.855đ', badge: 'Gia hạn DN • 1 Năm', note: 'Gia hạn USB Token Tổ chức DN' },
+                { term: '2y', name: 'Gia hạn VNPT CA Tổ chức DN - 2 Năm', price: '2.151.163đ', badge: 'Gia hạn DN • 2 Năm', note: 'Gia hạn USB Token Tổ chức DN' },
+                { term: '3y', name: 'Gia hạn VNPT CA Tổ chức DN - 3 Năm', price: '2.859.055đ', badge: 'Gia hạn DN • 3 Năm', note: 'Gia hạn ưu đãi Tổ chức DN' },
+                { term: '1y', name: 'ĐK mới VNPT-CA USB Token Tổ chức DN - 1 Năm', price: '1.411.855đ', badge: 'ĐK mới DN • 1 Năm', note: 'Đã bao gồm USB Token' },
+                { term: '2y', name: 'ĐK mới VNPT-CA USB Token Tổ chức DN - 2 Năm', price: '2.312.182đ', badge: 'ĐK mới DN • 2 Năm', note: 'Đã bao gồm USB Token' },
+                { term: '3y', name: 'ĐK mới VNPT-CA USB Token Tổ chức DN - 3 Năm', price: '3.055.418đ', badge: 'ĐK mới DN • 3 Năm', note: 'Đã bao gồm USB Token' },
+                { term: '1y', name: 'Gia hạn VNPT CA Cá nhân trong TCDN - 1 Năm', price: '648.000đ', badge: 'Cá nhân TCDN • 1 Năm', note: 'Gia hạn Cá nhân trong TCDN' },
+                { term: '2y', name: 'Gia hạn VNPT CA Cá nhân trong TCDN - 2 Năm', price: '1.080.000đ', badge: 'Cá nhân TCDN • 2 Năm', note: 'Gia hạn Cá nhân trong TCDN' },
+                { term: '3y', name: 'Gia hạn VNPT CA Cá nhân trong TCDN - 3 Năm', price: '1.404.000đ', badge: 'Cá nhân TCDN • 3 Năm', note: 'Gia hạn Cá nhân trong TCDN' },
+                { term: '1y', name: 'ĐK mới VNPT-CA Token Cá nhân trong TCDN - 1 Năm', price: '810.000đ', badge: 'ĐK mới Cá nhân • 1 Năm', note: 'Đã bao gồm USB Token' },
+                { term: '2y', name: 'ĐK mới VNPT-CA Token Cá nhân trong TCDN - 2 Năm', price: '1.242.000đ', badge: 'ĐK mới Cá nhân • 2 Năm', note: 'Đã bao gồm USB Token' },
+                { term: '3y', name: 'ĐK mới VNPT-CA Token Cá nhân TCDN - 3 Năm', price: '1.566.000đ', badge: 'ĐK mới Cá nhân • 3 Năm', note: 'Đã bao gồm USB Token' },
+                { term: '1y', name: 'VNPT SmartCA từ xa (Khách hàng TCDN) - 1 Năm', price: '1.249.855đ', badge: 'SmartCA DN • 1 Năm', note: 'Ký số từ xa TCDN' },
+                { term: '2y', name: 'VNPT SmartCA từ xa (Khách hàng TCDN) - 2 Năm', price: '2.150.182đ', badge: 'SmartCA DN • 2 Năm', note: 'Ký số từ xa TCDN' },
+                { term: '3y', name: 'VNPT SmartCA từ xa (Khách hàng TCDN) - 3 Năm', price: '2.859.055đ', badge: 'SmartCA DN • 3 Năm', note: 'Ký số từ xa TCDN' },
+                { term: '1y', name: 'VNPT SmartCA từ xa (Cá nhân trong tổ chức) - 1 Năm', price: '486.000đ', badge: 'SmartCA Cá nhân • 1 Năm', note: 'Ký từ xa Cá nhân trong tổ chức' },
+                { term: '2y', name: 'VNPT SmartCA từ xa (Cá nhân trong tổ chức) - 2 Năm', price: '891.000đ', badge: 'SmartCA Cá nhân • 2 Năm', note: 'Ký từ xa Cá nhân trong tổ chức' },
+                { term: '3y', name: 'VNPT SmartCA từ xa (Cá nhân trong tổ chức) - 3 Năm', price: '1.134.000đ', badge: 'SmartCA Cá nhân • 3 Năm', note: 'Ký từ xa Cá nhân trong tổ chức' }
+            ],
+            vnptInvoice: [
+                { term: 'all', name: 'HD 300 NEW (300 hóa đơn)', price: '421.200đ', badge: 'HD 300 NEW', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'HD 500 NEW (500 hóa đơn)', price: '589.680đ', badge: 'HD 500 NEW', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'HD 1000 NEW (1.000 hóa đơn)', price: '940.680đ', badge: 'HD 1000 NEW', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'HD 2000 NEW (2.000 hóa đơn)', price: '1.404.000đ', badge: 'HD 2000 NEW', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'HD 5000 NEW (5.000 hóa đơn)', price: '3.018.600đ', badge: 'HD 5000 NEW', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'HD 10000 NEW (10.000 hóa đơn)', price: '5.054.400đ', badge: 'HD 10000 NEW', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'HD MAX NEW (>10.000 hóa đơn)', price: 'SL HĐ * 421đ', badge: 'HD MAX NEW', note: 'Đã bao gồm VAT 8%' }
+            ],
+            vnptBhxh: [
+                { term: '1y', name: '18 tháng - VNPT-VAN 10', price: '216.000đ', badge: '18 tháng', note: 'VNPT-VAN 10' },
+                { term: '1y', name: '18 tháng - VNPT-VAN 100', price: '540.000đ', badge: '18 tháng', note: 'VNPT-VAN 100' },
+                { term: '1y', name: '18 tháng - VNPT-VAN 1000', price: '864.000đ', badge: '18 tháng', note: 'VNPT-VAN 1000' },
+                { term: '1y', name: '18 tháng - VNPT-VAN Max', price: '1.188.000đ', badge: '18 tháng', note: 'VNPT-VAN Max' },
+                { term: '2y', name: '33 tháng - VNPT-VAN 10', price: '345.600đ', badge: '33 tháng', note: 'VNPT-VAN 10' },
+                { term: '2y', name: '33 tháng - VNPT-VAN 100', price: '864.000đ', badge: '33 tháng', note: 'VNPT-VAN 100' },
+                { term: '2y', name: '33 tháng - VNPT-VAN 1000', price: '1.382.400đ', badge: '33 tháng', note: 'VNPT-VAN 1000' },
+                { term: '2y', name: '33 tháng - VNPT-VAN Max', price: '1.900.800đ', badge: '33 tháng', note: 'VNPT-VAN Max' },
+                { term: '3y', name: '48 tháng - VNPT-VAN 10', price: '410.400đ', badge: '48 tháng', note: 'VNPT-VAN 10' },
+                { term: '3y', name: '48 tháng - VNPT-VAN 100', price: '1.026.000đ', badge: '48 tháng', note: 'VNPT-VAN 100' },
+                { term: '3y', name: '48 tháng - VNPT-VAN 1000', price: '1.641.600đ', badge: '48 tháng', note: 'VNPT-VAN 1000' },
+                { term: '3y', name: '48 tháng - VNPT-VAN Max', price: '2.257.200đ', badge: '48 tháng', note: 'VNPT-VAN Max' },
+                { term: '3y', name: '60 tháng - VNPT-VAN 10', price: '518.400đ', badge: '60 tháng', note: 'VNPT-VAN 10' },
+                { term: '3y', name: '60 tháng - VNPT-VAN 100', price: '1.296.000đ', badge: '60 tháng', note: 'VNPT-VAN 100' },
+                { term: '3y', name: '60 tháng - VNPT-VAN 1000', price: '1.900.800đ', badge: '60 tháng', note: 'VNPT-VAN 1000' },
+                { term: '3y', name: '60 tháng - VNPT-VAN Max', price: '2.538.000đ', badge: '60 tháng', note: 'VNPT-VAN Max' }
+            ],
+            vnptMtt: [
+                { term: 'all', name: 'MTT 100 – Số lượng 100 hóa đơn', price: '162.000đ', badge: 'MTT 100', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'MTT 500 – Số lượng 500 hóa đơn', price: '324.000đ', badge: 'MTT 500', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'MTT 1000 – Số lượng 1000 hóa đơn', price: '615.600đ', badge: 'MTT 1000', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'MTT 1.500 – Số lượng 1.500 hóa đơn', price: '842.400đ', badge: 'MTT 1.500', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'MTT 5.000 – Số lượng 5.000 hóa đơn', price: '2.106.000đ', badge: 'MTT 5.000', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'MTT 10.000 – Số lượng 10.000 hóa đơn', price: '3.240.000đ', badge: 'MTT 10.000', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'MTT 50.000 – Số lượng 50.000 hóa đơn', price: '11.880.000đ', badge: 'MTT 50.000', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'MTT 100.000 – Số lượng 100.000 hóa đơn', price: '19.440.000đ', badge: 'MTT 100.000', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'MTT 500.000 – Số lượng 500.000 hóa đơn', price: '70.200.000đ', badge: 'MTT 500.000', note: 'Đã bao gồm VAT 8%' },
+                { term: 'all', name: 'MTT Max – Từ 500.000 hóa đơn trở lên', price: 'SL HĐ * 108đ', badge: 'MTT Max', note: 'Đã bao gồm VAT 8%' }
+            ]
+        };
+
+        let pricingCatalog = JSON.parse(JSON.stringify(DEFAULT_PRICING_CATALOG));
+
+        // ==========================================
+        // 2. DỮ LIỆU TÀI LIỆU HỖ TRỢ
+        // ==========================================
+        const supportDocs = [
+            {
+                title: "Hướng dẫn ký số PDF & Office offline bằng phần mềm vSign (vSignPdf.exe)",
+                topic: "Phần mềm hỗ trợ",
+                date: "15/03/2026",
+                summary: "Cách giải nén và sử dụng công cụ vSign Offline để đóng dấu chữ ký số trực tiếp lên tệp PDF, Word, Excel bằng USB Token.",
+                solution: "1. Chuyển sang tab Phần mềm hỗ trợ và tải 'Phần Mềm Ký Offline vSign (.zip)'.\n2. Giải nén toàn bộ tệp .zip vào một thư mục (giữ nguyên các tệp VGCA.*.dll, itextsharp.dll, libmupdf.dll đi kèm).\n3. Cắm USB Token VNPT-CA, nhấp chuột phải vào vSignPdf.exe -> Run as administrator.\n4. Chọn tệp PDF/tài liệu cần ký, chọn vị trí hiển thị chữ ký và nhập mã PIN Token để hoàn tất."
+            },
+            {
+                title: "Sửa lỗi “Có lỗi xảy ra trong quá trình ký số dichvucong” với VNPT-CA",
+                topic: "Lỗi ký số",
+                date: "15/03/2026",
+                summary: "Kiểm tra chạy VNPT-CA Plugin, cắm lại USB Token và cài đặt chứng thư gốc Root CA của VNPT để ký mượt trên Dịch vụ công Thuế.",
+                solution: "1. Tải và cài đặt VNPT-CA Plugin Ký Số mới nhất ở nút trên cùng hoặc tab Phần mềm hỗ trợ.\n2. Mở VNPT-CA Token Manager -> Chứng thư số -> Cài đặt Root CA.\n3. Tải lại trang dichvucong.gdt.gov.vn và tiến hành ký số."
+            },
+            {
+                title: "Hướng dẫn cài đặt Java cho Hải quan điện tử (VNACCS/VCIS)",
+                topic: "Phần mềm hỗ trợ",
+                date: "15/03/2026",
+                summary: "Cài đặt bộ Java 32-bit chuẩn tương thích cổng Hải quan điện tử và cấu hình Exception Site List để ký số không bị chặn.",
+                solution: "1. Chuyển sang tab Phần mềm hỗ trợ và tải mục 'Java Cho Hải Quan (VNACCS)'.\n2. Chạy tệp cài đặt .exe và hoàn tất cài đặt.\n3. Vào Control Panel -> Java -> tab Security -> Edit Site List -> thêm https://pus.customs.gov.vn và https://vnaccs.customs.gov.vn."
+            },
+            {
+                title: "Hướng dẫn ký offline bằng tool CTSigningHub trước khi nộp hồ sơ thuế",
+                topic: "Lỗi ký số",
+                date: "15/03/2026",
+                summary: "Giải nén tệp .rar và chạy CTSigningHub.exe để ký số offline bằng USB Token trước khi tải hồ sơ thuế lên Dịch vụ công.",
+                solution: "1. Giải nén tệp nén .rar và mở tệp thực thi CTSigningHub.exe.\n2. Cắm USB Token VNPT-CA, chọn tệp XML/PDF cần ký và nhập mã PIN.\n3. Tải tệp đã ký (_signed) lên cổng dichvucong.gdt.gov.vn để nộp."
+            },
+            {
+                title: "Sửa lỗi “Tờ khai không đúng định dạng với XSD” khi nộp trên eTax",
+                topic: "Nộp tờ khai thuế",
+                date: "28/01/2026",
+                summary: "Nâng cấp phần mềm HTKK lên phiên bản mới nhất 2026 và kết xuất lại tệp XML chuẩn trước khi ký nộp.",
+                solution: "1. Mở HTKK -> Công cụ -> Cập nhật phiên bản mới nhất.\n2. Mở lại tờ khai, bấm Ghi và Kết xuất XML mới.\n3. Đăng nhập thuedientu.gdt.gov.vn để nộp lại tệp XML vừa kết xuất."
+            },
+            {
+                title: "Hướng dẫn cập nhật số Serial chứng thư số VNPT-CA sau khi gia hạn",
+                topic: "VNPT-CA & SmartCA",
+                date: "10/02/2026",
+                summary: "Sau khi gia hạn chữ ký số VNPT-CA thành công, doanh nghiệp cần cập nhật số Serial mới trên hệ thống Thuế điện tử, Hóa đơn điện tử và BHXH.",
+                solution: "1. Vào thuedientu.gdt.gov.vn -> Quản lý tài khoản -> Thay đổi thông tin dịch vụ -> Cập nhật chữ ký số.\n2. Vào cổng VNPT Invoice -> Hệ thống -> Cấu hình chữ ký số để chọn Serial mới."
+            }
+        ];
+
+        function renderDocsList() {
+            const container = document.getElementById('docs-list-container');
+            if (!container) return;
+            const q = (document.getElementById('doc-search-input')?.value || '').toLowerCase().trim();
+            const topic = document.getElementById('doc-topic-select')?.value || 'all';
+
+            const filtered = supportDocs.filter(d => {
+                const matchTopic = topic === 'all' || d.topic === topic;
+                const matchText = !q || d.title.toLowerCase().includes(q) || d.summary.toLowerCase().includes(q);
+                return matchTopic && matchText;
+            });
+
+            container.innerHTML = filtered.map(d => `
+                <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200 hover:border-blue-300 transition">
+                    <div class="flex items-center gap-2 text-xs mb-2">
+                        <span class="bg-blue-50 text-brand-primary font-bold px-2.5 py-0.5 rounded-md">${d.topic}</span>
+                        <span class="text-slate-400">${d.date}</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-base text-slate-900 mb-1.5">${d.title}</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 mb-3">${d.summary}</p>
+                    <details class="bg-slate-50 rounded-xl p-3 border border-slate-200/80 text-xs text-slate-700">
+                        <summary class="font-bold text-brand-primary cursor-pointer">Xem các bước xử lý chi tiết</summary>
+                        <pre class="whitespace-pre-wrap font-sans mt-2 leading-relaxed">${d.solution}</pre>
+                    </details>
+                </div>
+            `).join('');
+        }
+
+        // ==========================================
+        // 3. CHUYỂN TAB CHÍNH & TRA CỨU THUẾ TRÊN TRANG
+        // ==========================================
+        function switchSupportTab(tabKey) {
+            document.querySelectorAll('.support-tab-panel').forEach(p => p.classList.add('hidden'));
+            const activePanel = document.getElementById(`tab-panel-${tabKey}`);
+            if (activePanel) activePanel.classList.remove('hidden');
+
+            document.querySelectorAll('.main-tab-btn').forEach(btn => {
+                const isTarget = btn.id === `main-tab-btn-${tabKey}`;
+                btn.className = isTarget
+                    ? 'main-tab-btn p-3 rounded-2xl text-xs sm:text-sm font-bold bg-amber-500 text-white shadow-lg flex items-center justify-center gap-2 transition'
+                    : 'main-tab-btn p-3 rounded-2xl text-xs sm:text-sm font-semibold bg-white/15 hover:bg-white/25 text-white border border-white/20 flex items-center justify-center gap-2 transition';
+            });
+        }
+
+        function searchTaxOfficerInfo() {
+            const mst = (document.getElementById('mst-officer-input')?.value || '').trim();
+            const resultEl = document.getElementById('tax-officer-result');
+            const iframeEl = document.getElementById('ttct-iframe');
+            const urlLabel = document.getElementById('ttct-current-url');
+            const extLink = document.getElementById('ttct-external-link');
+
+            const targetUrl = mst
+                ? `https://thongtincongty.vn/?s=${encodeURIComponent(mst)}`
+                : 'https://thongtincongty.vn/';
+
+            if (iframeEl) iframeEl.src = targetUrl;
+            if (urlLabel) urlLabel.textContent = targetUrl;
+            if (extLink) extLink.href = targetUrl;
+
+            if (resultEl) {
+                resultEl.innerHTML = mst
+                    ? `<p class="font-bold text-brand-primary mb-1">Đang hiển thị kết quả tra cứu trực tiếp cho MST: <span class="text-slate-900">${mst}</span></p><p class="text-xs text-slate-600">Khung dữ liệu bên dưới đã tự động tải thông tin doanh nghiệp và cơ quan thuế quản lý tương ứng.</p>`
+                    : `<p class="font-bold text-amber-800">Vui lòng nhập Mã số thuế doanh nghiệp (10 hoặc 13 số) để tra cứu chính xác hơn.</p>`;
+            }
+        }
+
+        function toggleEmbeddedTaxSite() {
+            const wrapper = document.getElementById('embedded-ttct-wrapper');
+            if (wrapper) {
+                wrapper.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        }
+
+        // ==========================================
+        // 4. TIỆN ÍCH KẾ TOÁN (VAT & ĐỌC CHỮ & XML)
+        // ==========================================
+        function readVietnameseNumber(number) {
+            if (!number || isNaN(number) || number <= 0) return 'Không đồng';
+            const units = ['', 'nghìn', 'triệu', 'tỷ', 'nghìn tỷ', 'triệu tỷ'];
+            const digits = ['không', 'một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bảy', 'tám', 'chín'];
+            let n = Math.round(number);
+            let groups = [];
+            while (n > 0) {
+                groups.push(n % 1000);
+                n = Math.floor(n / 1000);
+            }
+            let words = [];
+            for (let i = groups.length - 1; i >= 0; i--) {
+                const g = groups[i];
+                if (g === 0) continue;
+                const h = Math.floor(g / 100);
+                const t = Math.floor((g % 100) / 10);
+                const u = g % 10;
+                let str = '';
+                if (h > 0 || i < groups.length - 1) str += digits[h] + ' trăm ';
+                if (t > 1) {
+                    str += digits[t] + ' mươi ';
+                    if (u === 1) str += 'mốt ';
+                    else if (u === 5) str += 'lăm ';
+                    else if (u > 0) str += digits[u] + ' ';
+                } else if (t === 1) {
+                    str += 'mười ';
+                    if (u === 5) str += 'lăm ';
+                    else if (u > 0) str += digits[u] + ' ';
+                } else if (t === 0 && u > 0) {
+                    if (h > 0 || i < groups.length - 1) str += 'lẻ ';
+                    str += digits[u] + ' ';
+                }
+                words.push(str.trim() + (units[i] ? ' ' + units[i] : ''));
+            }
+            const res = words.join(' ').replace(/\s+/g, ' ').trim();
+            return res.charAt(0).toUpperCase() + res.slice(1) + ' đồng chẵn./.';
+        }
+
+        function calculateVatHelper() {
+            const base = parseFloat(document.getElementById('vat-base-amount')?.value || '0') || 0;
+            const rate = parseFloat(document.getElementById('vat-rate-select')?.value || '0') || 0;
+            const total = Math.round(base * (1 + rate));
+            const totalEl = document.getElementById('vat-total-display');
+            const wordsEl = document.getElementById('vat-words-display');
+            if (totalEl) totalEl.textContent = total.toLocaleString('vi-VN') + 'đ';
+            if (wordsEl) wordsEl.textContent = readVietnameseNumber(total);
+        }
+
+        function parseXmlFileInline(event) {
+            const file = event.target.files?.[0];
+            const out = document.getElementById('xml-preview-output');
+            if (!file || !out) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const parser = new DOMParser();
+                    const xmlDoc = parser.parseFromString(e.target.result, 'text/xml');
+                    const getTag = (names) => {
+                        for (const tag of names) {
+                            const el = xmlDoc.getElementsByTagName(tag)[0];
+                            if (el && el.textContent.trim()) return el.textContent.trim();
+                        }
+                        return 'Không tìm thấy trong tệp';
+                    };
+                    out.classList.remove('hidden');
+                    out.innerHTML = `
+                        <p><strong>Tên tệp:</strong> ${file.name}</p>
+                        <p><strong>Mã số thuế:</strong> ${getTag(['mst', 'MST', 'TaxCode'])}</p>
+                        <p><strong>Tên đơn vị:</strong> ${getTag(['tenNNT', 'Ten', 'Name', 'ComName'])}</p>
+                        <p><strong>Tổng tiền thanh toán:</strong> ${getTag(['TgTTTBSo', 'Amount', 'TongTien'])}</p>
+                    `;
+                } catch (err) {
+                    out.classList.remove('hidden');
+                    out.innerHTML = `<p class="text-red-600 font-semibold">Không thể phân tích tệp XML này.</p>`;
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        // ==========================================
+        // 5. RENDER DROPDOWN BẢNG GIÁ & BẢNG CHI TIẾT 4 TAB
+        // ==========================================
+        function renderPricingDropdownOptions() {
+            const mapConfig = [
+                { key: 'vnptCa', selectId: 'select-vnpt-ca' },
+                { key: 'vnptInvoice', selectId: 'select-vnpt-invoice' },
+                { key: 'vnptBhxh', selectId: 'select-vnpt-bhxh' },
+                { key: 'vnptMtt', selectId: 'select-vnpt-mtt' }
+            ];
+
+            mapConfig.forEach(cfg => {
+                const selectEl = document.getElementById(cfg.selectId);
+                if (!selectEl) return;
+                const items = pricingCatalog[cfg.key] || [];
+                selectEl.innerHTML = items.map((item, idx) =>
+                    `<option value="${idx}">${item.name} — ${item.price}</option>`
+                ).join('');
+                updateSinglePackageDropdown(cfg.key);
+            });
+        }
+
+        function updateSinglePackageDropdown(categoryKey) {
+            const idsMap = {
+                vnptCa: { select: 'select-vnpt-ca', price: 'price-vnpt-ca', badge: 'badge-vnpt-ca', note: 'note-vnpt-ca' },
+                vnptInvoice: { select: 'select-vnpt-invoice', price: 'price-vnpt-invoice', badge: 'badge-vnpt-invoice', note: 'note-vnpt-invoice' },
+                vnptBhxh: { select: 'select-vnpt-bhxh', price: 'price-vnpt-bhxh', badge: 'badge-vnpt-bhxh', note: 'note-vnpt-bhxh' },
+                vnptMtt: { select: 'select-vnpt-mtt', price: 'price-vnpt-mtt', badge: 'badge-vnpt-mtt', note: 'note-vnpt-mtt' }
+            };
+            const target = idsMap[categoryKey];
+            if (!target) return;
+
+            const selectEl = document.getElementById(target.select);
+            const items = pricingCatalog[categoryKey] || [];
+            const selectedItem = items[parseInt(selectEl?.value || '0', 10)] || items[0];
+            if (!selectedItem) return;
+
+            const priceEl = document.getElementById(target.price);
+            const badgeEl = document.getElementById(target.badge);
+            const noteEl = document.getElementById(target.note);
+
+            if (priceEl) priceEl.textContent = selectedItem.price;
+            if (badgeEl) badgeEl.textContent = selectedItem.badge;
+            if (noteEl) noteEl.textContent = selectedItem.note;
+        }
+
+        function applyMasterTermDropdown(termKey) {
+            const categories = ['vnptCa', 'vnptInvoice', 'vnptBhxh', 'vnptMtt'];
+            const selectIds = {
+                vnptCa: 'select-vnpt-ca',
+                vnptInvoice: 'select-vnpt-invoice',
+                vnptBhxh: 'select-vnpt-bhxh',
+                vnptMtt: 'select-vnpt-mtt'
+            };
+
+            categories.forEach(cat => {
+                const items = pricingCatalog[cat] || [];
+                const foundIdx = termKey === 'all' ? 0 : items.findIndex(i => i.term === termKey);
+                const selectEl = document.getElementById(selectIds[cat]);
+                if (selectEl && foundIdx >= 0) {
+                    selectEl.value = String(foundIdx);
+                    updateSinglePackageDropdown(cat);
+                }
+            });
+        }
+
+        function chooseDropdownPackage(categoryKey) {
+            const selectIds = {
+                vnptCa: 'select-vnpt-ca',
+                vnptInvoice: 'select-vnpt-invoice',
+                vnptBhxh: 'select-vnpt-bhxh',
+                vnptMtt: 'select-vnpt-mtt'
+            };
+            const selectEl = document.getElementById(selectIds[categoryKey]);
+            const items = pricingCatalog[categoryKey] || [];
+            const item = items[parseInt(selectEl?.value || '0', 10)] || items[0];
+            if (!item) return;
+
+            fillPackageToRegisterForm(`${item.name} (${item.price})`);
+        }
+
+        function fillPackageToRegisterForm(text) {
+            const inputEl = document.getElementById('reg-selected-package');
+            if (inputEl) {
+                inputEl.value = text;
+                inputEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                inputEl.focus();
+            }
+            showToast('Đã chọn gói cước', text);
+        }
+
+        function switchVnptPricingTab(tabKey) {
+            ['ca', 'bhxh', 'invoice', 'mtt'].forEach(k => {
+                const btn = document.getElementById(`vnpt-tab-${k}`);
+                if (!btn) return;
+                btn.className = k === tabKey
+                    ? 'vnpt-price-tab px-3.5 py-2 rounded-xl text-xs font-bold bg-brand-primary text-white shadow-sm transition'
+                    : 'vnpt-price-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-blue-50 transition';
+            });
+
+            const container = document.getElementById('vnpt-pricing-table-container');
+            if (!container) return;
+
+            if (tabKey === 'ca') {
+                container.innerHTML = `
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-blue-50 text-brand-primary border-b border-blue-200">
+                                <th class="p-3.5 font-heading font-bold">Gói dịch vụ VNPT-CA &amp; SmartCA</th>
+                                <th class="p-3.5 font-heading font-bold text-center">1 Năm</th>
+                                <th class="p-3.5 font-heading font-bold text-center">2 Năm</th>
+                                <th class="p-3.5 font-heading font-bold text-center">3 Năm</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200">
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-semibold text-slate-900">Gia hạn chữ ký số VNPT CA Tổ chức DN</td>
+                                <td class="p-3.5 text-center font-bold text-brand-primary cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('Gia hạn VNPT-CA Tổ chức DN 1 Năm - 1.249.855đ')">1.249.855đ</td>
+                                <td class="p-3.5 text-center font-bold text-brand-primary cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('Gia hạn VNPT-CA Tổ chức DN 2 Năm - 2.151.163đ')">2.151.163đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('Gia hạn VNPT-CA Tổ chức DN 3 Năm - 2.859.055đ')">2.859.055đ</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-semibold text-slate-900">Đăng ký mới VNPT-CA USB Token (Đã bao gồm Token) Tổ chức DN</td>
+                                <td class="p-3.5 text-center font-bold text-brand-primary cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('ĐK mới VNPT-CA Token Tổ chức DN 1 Năm - 1.411.855đ')">1.411.855đ</td>
+                                <td class="p-3.5 text-center font-bold text-brand-primary cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('ĐK mới VNPT-CA Token Tổ chức DN 2 Năm - 2.312.182đ')">2.312.182đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('ĐK mới VNPT-CA Token Tổ chức DN 3 Năm - 3.055.418đ')">3.055.418đ</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-semibold text-slate-900">Gia hạn chữ ký số VNPT CA Cá nhân trong TCDN</td>
+                                <td class="p-3.5 text-center font-bold text-brand-primary cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('Gia hạn VNPT-CA Cá nhân trong TCDN 1 Năm - 648.000đ')">648.000đ</td>
+                                <td class="p-3.5 text-center font-bold text-brand-primary cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('Gia hạn VNPT-CA Cá nhân trong TCDN 2 Năm - 1.080.000đ')">1.080.000đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('Gia hạn VNPT-CA Cá nhân trong TCDN 3 Năm - 1.404.000đ')">1.404.000đ</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-semibold text-slate-900">Đăng ký mới VNPT-CA USB Token (Đã bao gồm Token) Cá nhân trong TCDN</td>
+                                <td class="p-3.5 text-center font-bold text-brand-primary cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('ĐK mới VNPT-CA Token Cá nhân trong TCDN 1 Năm - 810.000đ')">810.000đ</td>
+                                <td class="p-3.5 text-center font-bold text-brand-primary cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('ĐK mới VNPT-CA Token Cá nhân trong TCDN 2 Năm - 1.242.000đ')">1.242.000đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('ĐK mới VNPT-CA Token Cá nhân trong TCDN 3 Năm - 1.566.000đ')">1.566.000đ</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-semibold text-slate-900">Đăng ký VNPT SmartCA từ xa (Cho khách hàng TCDN)</td>
+                                <td class="p-3.5 text-center font-bold text-brand-primary cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT SmartCA TCDN 1 Năm - 1.249.855đ')">1.249.855đ</td>
+                                <td class="p-3.5 text-center font-bold text-brand-primary cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT SmartCA TCDN 2 Năm - 2.150.182đ')">2.150.182đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT SmartCA TCDN 3 Năm - 2.859.055đ')">2.859.055đ</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-semibold text-slate-900">Đăng ký VNPT SmartCA từ xa (Cho khách hàng Cá nhân trong tổ chức)</td>
+                                <td class="p-3.5 text-center font-bold text-brand-primary cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT SmartCA Cá nhân trong tổ chức 1 Năm - 486.000đ')">486.000đ</td>
+                                <td class="p-3.5 text-center font-bold text-brand-primary cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT SmartCA Cá nhân trong tổ chức 2 Năm - 891.000đ')">891.000đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT SmartCA Cá nhân trong tổ chức 3 Năm - 1.134.000đ')">1.134.000đ</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                `;
+            } else if (tabKey === 'bhxh') {
+                container.innerHTML = `
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-emerald-50 text-emerald-800 border-b border-emerald-200">
+                                <th class="p-3.5 font-heading font-bold">Gói dịch vụ VNPT BHXH</th>
+                                <th class="p-3.5 font-heading font-bold text-center">18 tháng</th>
+                                <th class="p-3.5 font-heading font-bold text-center">33 tháng</th>
+                                <th class="p-3.5 font-heading font-bold text-center">48 tháng</th>
+                                <th class="p-3.5 font-heading font-bold text-center">60 tháng</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200">
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-bold text-slate-900">VNPT-VAN 10</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN 10 (18 tháng) - 216.000đ')">216.000đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN 10 (33 tháng) - 345.600đ')">345.600đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN 10 (48 tháng) - 410.400đ')">410.400đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN 10 (60 tháng) - 518.400đ')">518.400đ</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-bold text-slate-900">VNPT-VAN 100</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN 100 (18 tháng) - 540.000đ')">540.000đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN 100 (33 tháng) - 864.000đ')">864.000đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN 100 (48 tháng) - 1.026.000đ')">1.026.000đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN 100 (60 tháng) - 1.296.000đ')">1.296.000đ</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-bold text-slate-900">VNPT-VAN 1000</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN 1000 (18 tháng) - 864.000đ')">864.000đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN 1000 (33 tháng) - 1.382.400đ')">1.382.400đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN 1000 (48 tháng) - 1.641.600đ')">1.641.600đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN 1000 (60 tháng) - 1.900.800đ')">1.900.800đ</td>
+                            </tr>
+                            <tr class="hover:bg-slate-50">
+                                <td class="p-3.5 font-bold text-slate-900">VNPT-VAN Max</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN Max (18 tháng) - 1.188.000đ')">1.188.000đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN Max (33 tháng) - 1.900.800đ')">1.900.800đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN Max (48 tháng) - 2.257.200đ')">2.257.200đ</td>
+                                <td class="p-3.5 text-center font-bold text-emerald-700 cursor-pointer hover:underline" onclick="fillPackageToRegisterForm('VNPT BHXH VNPT-VAN Max (60 tháng) - 2.538.000đ')">2.538.000đ</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                `;
+            } else if (tabKey === 'invoice') {
+                const invoiceRows = [
+                    { stt: 1, name: 'HD 300 NEW', qty: '300', price: '421.200đ' },
+                    { stt: 2, name: 'HD 500 NEW', qty: '500', price: '589.680đ' },
+                    { stt: 3, name: 'HD 1000 NEW', qty: '1.000', price: '940.680đ' },
+                    { stt: 4, name: 'HD 2000 NEW', qty: '2.000', price: '1.404.000đ' },
+                    { stt: 5, name: 'HD 5000 NEW', qty: '5.000', price: '3.018.600đ' },
+                    { stt: 6, name: 'HD 10000 NEW', qty: '10.000', price: '5.054.400đ' },
+                    { stt: 7, name: 'HD MAX NEW', qty: '>10.000', price: '= Số lượng HĐ * 421đ' }
+                ];
+                container.innerHTML = `
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-amber-50 text-amber-900 border-b border-amber-200">
+                                <th class="p-3.5 font-heading font-bold w-16 text-center">STT</th>
+                                <th class="p-3.5 font-heading font-bold">Tên gói cước VNPT INVOICE</th>
+                                <th class="p-3.5 font-heading font-bold text-center">Số lượng hóa đơn</th>
+                                <th class="p-3.5 font-heading font-bold text-right">Giá cước đã bao gồm VAT 8%</th>
+                                <th class="p-3.5 font-heading font-bold text-center w-28">Thao tác</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200">
+                            ${invoiceRows.map(r => `
+                                <tr class="hover:bg-slate-50">
+                                    <td class="p-3.5 text-center font-semibold text-slate-500">${r.stt}</td>
+                                    <td class="p-3.5 font-bold text-slate-900">${r.name}</td>
+                                    <td class="p-3.5 text-center font-semibold text-slate-700">${r.qty}</td>
+                                    <td class="p-3.5 text-right font-extrabold text-amber-700">${r.price}</td>
+                                    <td class="p-3.5 text-center">
+                                        <button type="button" onclick="fillPackageToRegisterForm('VNPT INVOICE ${r.name} - ${r.price}')" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold">Chọn gói</button>
+                                    </td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                `;
+            } else if (tabKey === 'mtt') {
+                const mttRows = [
+                    { stt: 1, name: 'MTT 100 – Số lượng 100 hóa đơn', price: '162.000đ' },
+                    { stt: 2, name: 'MTT 500 – Số lượng 500 hóa đơn', price: '324.000đ' },
+                    { stt: 3, name: 'MTT 1000 – Số lượng 1000 hóa đơn', price: '615.600đ' },
+                    { stt: 4, name: 'MTT 1.500 – Số lượng 1.500 hóa đơn', price: '842.400đ' },
+                    { stt: 5, name: 'MTT 5.000 – Số lượng 5.000 hóa đơn', price: '2.106.000đ' },
+                    { stt: 6, name: 'MTT 10.000 – Số lượng 10.000 hóa đơn', price: '3.240.000đ' },
+                    { stt: 7, name: 'MTT 50.000 – Số lượng 50.000 hóa đơn', price: '11.880.000đ' },
+                    { stt: 8, name: 'MTT 100.000 – Số lượng 100.000 hóa đơn', price: '19.440.000đ' },
+                    { stt: 9, name: 'MTT 500.000 – Số lượng 500.000 hóa đơn', price: '70.200.000đ' },
+                    { stt: 10, name: 'MTT Max – Từ 500,000 hóa đơn trở lên', price: 'Số lượng hóa đơn * 108 đồng' }
+                ];
+                container.innerHTML = `
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-purple-50 text-purple-900 border-b border-purple-200">
+                                <th class="p-3.5 font-heading font-bold w-16 text-center">STT</th>
+                                <th class="p-3.5 font-heading font-bold">Gói dịch vụ VNPT INVOICE MTT</th>
+                                <th class="p-3.5 font-heading font-bold text-right">Giá cước đã bao gồm VAT 8%</th>
+                                <th class="p-3.5 font-heading font-bold text-center w-28">Thao tác</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200">
+                            ${mttRows.map(r => `
+                                <tr class="hover:bg-slate-50">
+                                    <td class="p-3.5 text-center font-semibold text-slate-500">${r.stt}</td>
+                                    <td class="p-3.5 font-bold text-slate-900">${r.name}</td>
+                                    <td class="p-3.5 text-right font-extrabold text-purple-700">${r.price}</td>
+                                    <td class="p-3.5 text-center">
+                                        <button type="button" onclick="fillPackageToRegisterForm('VNPT INVOICE MTT ${r.name} - ${r.price}')" class="px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-700 text-white text-xs font-bold">Chọn gói</button>
+                                    </td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                `;
+            }
+        }
+
+        function submitQuickRegister(event) {
+            event.preventDefault();
+            const pkg = document.getElementById('reg-selected-package')?.value || '';
+            const name = document.getElementById('reg-name')?.value || '';
+            const phone = document.getElementById('reg-phone')?.value || '';
+            showToast('Đã tiếp nhận yêu cầu!', `Cảm ơn ${name}, chuyên viên VNPT (0916.731.612) sẽ liên hệ ${phone} để hỗ trợ gói: ${pkg}`);
+            event.target.reset();
+            const pkgInput = document.getElementById('reg-selected-package');
+            if (pkgInput) pkgInput.value = pkg;
+        }
+
+        let toastTimer;
+        function showToast(title, desc) {
+            const box = document.getElementById('toast-box');
+            const titleEl = document.getElementById('toast-title');
+            const descEl = document.getElementById('toast-desc');
+            if (!box || !titleEl || !descEl) return;
+            titleEl.textContent = title;
+            descEl.textContent = desc;
+            box.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => box.classList.add('hidden'), 4500);
+        }
+
+        window.onload = function() {
+            renderDocsList();
+            renderPricingDropdownOptions();
+            switchVnptPricingTab('ca');
+            calculateVatHelper();
+        };
+    </script>
+</body>
+</html>
